@@ -13,7 +13,7 @@
     <nav class="header-nav header-nav--right" aria-label="Music">
       <a class="page-link" href="{{ '/music/about/' | relative_url }}">Music Bio</a>
       <a class="page-link" href="{{ '/music/engagements/' | relative_url }}">Performances</a>
-      <a class="page-link" href="{{ '/music/recordings/' | relative_url }}">Recordings</a>
+      {% comment %}<a class="page-link" href="{{ '/music/recordings/' | relative_url }}">Recordings</a>{% endcomment %}
     </nav>
 
     <input type="checkbox" id="nav-trigger" class="nav-trigger" />
@@ -34,7 +34,7 @@
       <p class="header-mobile-group-label">Music</p>
       <a class="page-link" href="{{ '/music/about/' | relative_url }}">Music Bio</a>
       <a class="page-link" href="{{ '/music/engagements/' | relative_url }}">Performances</a>
-      <a class="page-link" href="{{ '/music/recordings/' | relative_url }}">Recordings</a>
+      {% comment %}<a class="page-link" href="{{ '/music/recordings/' | relative_url }}">Recordings</a>{% endcomment %}
     </div>
   </div>
 </header>
